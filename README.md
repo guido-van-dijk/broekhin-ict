@@ -9,7 +9,7 @@ Webapplicatie voor het reserveren van ICT-middelen en beheren van formulieren bi
 - Formulieren invullen die door de beheerder zijn aangemaakt
 - Beschikbaarheid bekijken per datum
 
-### Beheerder (Martin / TOA ICT)
+### Beheerder (TOA ICT)
 - Dashboard met statistieken
 - ICT-resources beheren (toevoegen, bewerken, deactiveren)
 - Reserveringen inzien en beheren
@@ -27,7 +27,7 @@ Webapplicatie voor het reserveren van ICT-middelen en beheren van formulieren bi
 ### 1. Repository klonen
 
 ```bash
-git clone https://github.com/JOUW-USERNAME/broekhin-ict.git
+git clone https://github.com/guido-van-dijk/broekhin-ict.git
 cd broekhin-ict
 ```
 

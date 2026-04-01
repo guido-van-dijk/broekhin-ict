@@ -9,6 +9,7 @@ import AdminReservations from './pages/AdminReservations';
 import FormBuilder from './pages/FormBuilder';
 import FormSubmissions from './pages/FormSubmissions';
 import Reports from './pages/Reports';
+import AdminSettings from './pages/AdminSettings';
 import './App.css';
 
 function ProtectedRoute({ children }) {
@@ -33,6 +34,7 @@ function AdminLayout({ children }) {
           <Link to="/admin/reservations">Reserveringen</Link>
           <Link to="/admin/forms">Formulieren</Link>
           <Link to="/admin/reports">Rapportages</Link>
+          <Link to="/admin/settings">Instellingen</Link>
           <button onClick={logout} className="btn-link">Uitloggen</button>
         </div>
       </nav>
@@ -70,6 +72,7 @@ export default function App() {
         <Route path="/admin/forms" element={<ProtectedRoute><AdminLayout><FormBuilder /></AdminLayout></ProtectedRoute>} />
         <Route path="/admin/forms/:id/submissions" element={<ProtectedRoute><AdminLayout><FormSubmissions /></AdminLayout></ProtectedRoute>} />
         <Route path="/admin/reports" element={<ProtectedRoute><AdminLayout><Reports /></AdminLayout></ProtectedRoute>} />
+        <Route path="/admin/settings" element={<ProtectedRoute><AdminLayout><AdminSettings /></AdminLayout></ProtectedRoute>} />
       </Routes>
     </BrowserRouter>
   );
