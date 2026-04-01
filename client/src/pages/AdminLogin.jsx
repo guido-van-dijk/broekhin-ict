@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { api } from '../api';
 
@@ -6,7 +6,12 @@ export default function AdminLogin() {
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
+  const [appName, setAppName] = useState('');
   const navigate = useNavigate();
+
+  useEffect(() => {
+    api('/settings').then(s => { if (s.appName) setAppName(s.appName); });
+  }, []);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -26,7 +31,7 @@ export default function AdminLogin() {
   return (
     <div className="login-page">
       <div className="login-card">
-        <h1>Broekhin ICT</h1>
+        <h1>{appName}</h1>
         <p>Admin Login</p>
         <form onSubmit={handleSubmit}>
           <div className="form-group">
