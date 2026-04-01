@@ -1,0 +1,10 @@
+node_modules
+*.db
+*.db-shm
+*.db-wal
+client/dist
+client/node_modules
+server/node_modules
+.git
+.claude
+.DS_Store
